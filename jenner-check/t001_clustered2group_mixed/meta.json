@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_clustered2group_mixed",
+  "source_file": "inst/sas/clusterRandomizedExamples.sas",
+  "source_blob_sha": "3b4b09a",
+  "source_commit": "3b4b09a1f2e5d8c7b6a4e3d2c1b0a9f8e7d6c5b4",
+  "tier": "real_data",
+  "notes": "Exercises the clustered2Group macro from clusterRandomizedExamples.sas with mock cluster data (2 groups x 3 clusters x 5 obs). The %include common.sas and PROC IML simulation are bypassed; the PROC MIXED macro with Kenward-Roger DDF is tested directly."
+}

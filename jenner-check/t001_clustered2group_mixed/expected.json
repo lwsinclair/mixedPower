@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-11T23:40:50Z",
+  "_captured_run_id": "r_019eb910645970428587a21e10863124",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA clusterMock",
+    "NOTE: Wrote clusterMock (30 rows, 5 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 5 variables",
+    "NOTE: PROC MIXED data=clusterMock"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

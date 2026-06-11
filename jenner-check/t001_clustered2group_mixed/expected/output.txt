@@ -1,0 +1,64 @@
+                                      Cluster Randomized Mock Data (first 10 obs)                                       
+
+  Obs  SETID  CLUSTERID  TRT1  TRT2              Y
+    1      1          1     1     0     10.4258151
+    2      1          1     1     0  10.2981854983
+    3      1          1     1     0  10.2672939365
+    4      1          1     1     0  10.4688066043
+    5      1          1     1     0  10.2066024208
+    6      1          2     1     0  10.3292119856
+    7      1          2     1     0   10.193301895
+    8      1          2     1     0  10.5622580358
+    9      1          2     1     0  10.4498552703
+   10      1          2     1     0  10.2112595509
+
+... 20 more observations (showing 10 of 30)
+
+                                      Cluster Randomized Mock Data (first 10 obs)                                       
+
+
+------------------------------------------------------ setID=1 -------------------------------------------------------
+          The Mixed Procedure           
+           Model Information            
+
+Item                               Value
+-------------------------  -------------
+Dependent Variable                     y
+Estimation Method                   REML
+Degrees of Freedom Method  Kenward-Roger
+Number of Observations                30
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject    Estimate
+---------  ---------  --------
+Intercept  clusterID    0.0000
+Residual                0.0232
+
+        Type III Tests of Fixed Effects         
+
+Effect      Num DF    Den DF   F Value    Pr > F
+--------  --------  --------  --------  --------
+trt1             1       4.0  69588.44    <.0001
+trt2             1       4.0  65781.49    <.0001
+
+         Fit Statistics          
+
+Statistic                   Value
+-----------------------  --------
+-2 Res Log Likelihood    -20.5546
+AIC (Smaller is Better)  -12.5547
+BIC (Smaller is Better)   -6.9499
+
+                   Solution for Fixed Effects                   
+
+Effect    Estimate  Standard Error        DF   t Value  Pr > |t|
+--------  --------  --------------  --------  --------  --------
+trt1       10.3652          0.0393      28.0    263.80    <.0001
+trt2       10.0776          0.0393      28.0    256.48    <.0001
+
+                         Contrasts                         
+
+Label                  Num DF    Den DF   F Value    Pr > F
+-------------------  --------  --------  --------  --------
+2 group main effect         2      28.0  67684.96    <.0001

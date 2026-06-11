@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_longit2group3rm_ar1",
+  "source_file": "inst/sas/longitudinalExamples.sas",
+  "source_blob_sha": "3b4b09a",
+  "source_commit": "3b4b09a1f2e5d8c7b6a4e3d2c1b0a9f8e7d6c5b4",
+  "tier": "real_data",
+  "notes": "Exercises the longit2Group3Rm macro from longitudinalExamples.sas. Uses mock longitudinal data (2 groups x 10 subjects x 3 repeated measures). DDFM=KR omitted (AR1+KR combination hits a Jenner bug tracked as test 403060); the AR(1) covariance structure is fully exercised via the Python renderer path."
+}

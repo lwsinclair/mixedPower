@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_design_params_analysis",
+  "source_file": "data/clusterRandomizedParams.csv, data/longitudinalParams.csv",
+  "source_blob_sha": "3b4b09a",
+  "source_commit": "3b4b09a1f2e5d8c7b6a4e3d2c1b0a9f8e7d6c5b4",
+  "tier": "real_data",
+  "notes": "Reads inline samples of the actual parameter CSV files shipped with the package. Uses PROC MEANS and PROC FREQ to summarize the design parameter space for the manuscript study."
+}

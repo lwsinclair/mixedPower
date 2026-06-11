@@ -1,0 +1,48 @@
+
+------------------------------------------------------ setID=1 -------------------------------------------------------
+      The Mixed Procedure       
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Dependent Variable             y
+Estimation Method           REML
+Covariance Structure       AR(1)
+Number of Observations        60
+
+Covariance Parameter Estimates
+
+Cov Parm  Estimate
+--------  --------
+Residual    0.0117
+AR(1)      -0.2233
+
+         Type III Tests of Fixed Effects         
+
+Effect       Num DF    Den DF   F Value    Pr > F
+---------  --------  --------  --------  --------
+trt1_rep1         1      54.0  23745.24    <.0001
+trt1_rep2         1      54.0  25991.31    <.0001
+trt1_rep3         1      54.0  29052.25    <.0001
+trt2_rep1         1      54.0  27191.60    <.0001
+trt2_rep2         1      54.0  29102.39    <.0001
+trt2_rep3         1      54.0  30563.63    <.0001
+
+          Fit Statistics          
+
+Statistic                    Value
+-----------------------  ---------
+-2 Res Log Likelihood    -104.8352
+AIC (Smaller is Better)  -100.8352
+BIC (Smaller is Better)   -98.8437
+
+                   Solution for Fixed Effects                    
+
+Effect     Estimate  Standard Error        DF   t Value  Pr > |t|
+---------  --------  --------------  --------  --------  --------
+trt1_rep1    5.2633          0.0342      54.0    154.09    <.0001
+trt1_rep2    5.5066          0.0342      54.0    161.22    <.0001
+trt1_rep3    5.8218          0.0342      54.0    170.45    <.0001
+trt2_rep1    5.6323          0.0342      54.0    164.90    <.0001
+trt2_rep2    5.8269          0.0342      54.0    170.59    <.0001
+trt2_rep3    5.9713          0.0342      54.0    174.82    <.0001

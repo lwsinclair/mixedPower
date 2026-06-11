@@ -1,0 +1,30 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA clusterMock
+
+
+NOTE: Wrote clusterMock (30 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=clusterMock
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables
+NOTE: PROC MIXED data=clusterMock
+
+NOTE: PROC MIXED data=_mixed_by_temp_1
+
+NOTE: PROC MIXED: using R wrapper (mixed_renderer.R).
+NOTE: PROC MIXED results written to: ./ods_output/mixed_results.spec.json
+NOTE: lmer formula: y ~ trt1 + trt2 - 1 + (1 | clusterID)
+NOTE: boundary (singular) fit: see help('isSingular')
+NOTE: Warning message:
+NOTE: In readLines(con = "stdin") : incomplete final line found on 'stdin'
+NOTE: ODS plot written: mixed_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: mixed_residual_histogram_panel.spec.json
+NOTE: ODS plot written: mixed_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: mixed_qq_plot.spec.json
+NOTE: ODS plot written: mixed_diagnostics.spec.json
+NOTE: PROC MIXED ODS Graphics generated.
